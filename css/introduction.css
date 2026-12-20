@@ -1,0 +1,139 @@
+@charset "utf-8";
+/* ============================================================
+   公司简介页 introduction.css
+   页头、导航、页脚在 base.css。
+   主色 #ff8fb1  辅助色 #ffe9f0  强调色 #e75480
+   ============================================================ */
+
+/* ---------- 页头横幅 ---------- */
+.page-banner{
+	padding-top:25px;
+	margin-bottom:35px;
+}
+.page-banner h1{
+	font-size:34px;
+	color:#e75480;
+	letter-spacing:2px;
+	margin-bottom:10px;
+}
+.intro{
+	width:900px;
+	font-size:16px;
+	line-height:1.9;
+	color:#403328;
+	margin-bottom:18px;
+}
+.page-banner img{
+	width:1200px;
+	height:auto;
+	display:block;
+}
+
+/* ---------- 正文区：左文右图，图下面是相关链接 ---------- */
+.about{
+	overflow:hidden;
+}
+.about .text{
+	float:left;
+	width:720px;
+	margin-right:20px;
+}
+.about .text p{
+	font-size:16px;
+	line-height:1.9;
+	color:#403328;
+	margin-bottom:14px;
+	text-indent:2em;
+}
+.about .text strong{
+	color:#e75480;
+}
+.about .pic{
+	float:right;
+	width:430px;
+	margin-bottom:25px;
+}
+.about .pic img{
+	width:430px;
+	height:auto;
+	display:block;
+	border-radius:8px;
+}
+.about .pic figcaption{
+	font-size:14px;
+	line-height:1.8;
+	color:#797778;
+	margin-top:6px;
+}
+.links{
+	float:right;
+	width:390px;
+	padding:20px;
+	background-color:#ffe9f0;
+	border-radius:8px;
+}
+.links h3{
+	font-size:18px;
+	color:#e75480;
+	margin-bottom:10px;
+}
+.links li{
+	line-height:2.1;
+	font-size:15px;
+}
+.links a:hover{
+	color:#e75480;
+	text-decoration:underline;
+}
+
+/* ---------- 明星目录图 ---------- */
+.others{
+	clear:both;
+	padding-top:40px;
+}
+.others p{
+	font-size:16px;
+	line-height:1.9;
+	color:#403328;
+	margin-bottom:16px;
+}
+.others img{
+	width:1198px;
+	height:auto;
+	display:block;
+	border:1px solid #ffe9f0;
+}
+
+/* ---------- 活动视频 ---------- */
+.video{
+	padding-top:40px;
+}
+.video p{
+	font-size:16px;
+	line-height:1.9;
+	color:#403328;
+	margin-bottom:18px;
+}
+.video-box{
+	float:left;
+	width:360px;
+	margin-right:40px;
+	text-align:center;
+}
+.video-box video{
+	width:360px;
+	height:auto;
+	background-color:#ffe9f0;
+	border-radius:8px;
+}
+.video-box p{
+	font-size:14px;
+	color:#797778;
+	margin-top:6px;
+}
+
+/* ---------- 清浮动：让父元素包住浮动的正文、图和视频 ---------- */
+.about .center,
+.video .center{
+	overflow:hidden;
+}

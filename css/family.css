@@ -1,0 +1,85 @@
+@charset "utf-8";
+/* ============================================================
+   三丽鸥家族页 family.css
+   页头、导航、页脚在 base.css，这里只写这一页的横幅和角色卡片。
+   主色 #ff8fb1  辅助色 #ffe9f0  强调色 #e75480
+   ============================================================ */
+
+/* ---------- 页头横幅 ---------- */
+.page-banner{
+	padding-top:25px;
+}
+.page-banner h1{
+	font-size:34px;
+	color:#e75480;
+	letter-spacing:2px;
+	margin-bottom:10px;
+}
+.intro{
+	width:900px;
+	font-size:16px;
+	line-height:1.9;
+	color:#403328;
+	margin-bottom:18px;
+}
+.page-banner img{
+	width:1200px;
+	height:auto;
+	display:block;
+}
+
+/* ---------- 24 位角色：一行六张 ---------- */
+.family{
+	padding-top:35px;
+}
+.family ul{
+	overflow:hidden;
+}
+.family li{
+	float:left;
+	width:185px;
+	margin:0 15px 20px 0;
+}
+.family li img{
+	width:175px;
+	height:175px;
+	border:3px solid #ffe9f0;
+	border-radius:8px;
+	transition:all 0.3s;
+}
+/* 鼠标移到卡片上，边框换主色并浮起一层阴影 */
+.family li img:hover{
+	border:3px solid #ff8fb1;
+	box-shadow:0 10px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- 库洛米图集：图在上、说明在下 ---------- */
+.kuromi{
+	padding-top:30px;
+}
+.kuromi figure{
+	float:left;
+	width:270px;
+	margin:0 40px 25px 0;
+}
+.kuromi figure.last{
+	margin-right:0;
+}
+.kuromi img{
+	width:270px;
+	height:200px;
+	display:block;
+	border-radius:8px;
+}
+.kuromi figcaption{
+	font-size:14px;
+	line-height:1.7;
+	color:#797778;
+	margin-top:8px;
+}
+
+/* ---------- 清浮动：让父元素包住浮动的卡片和图集 ---------- */
+.family .center,
+.kuromi .center{
+	overflow:hidden;
+}

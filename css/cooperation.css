@@ -1,0 +1,188 @@
+@charset "utf-8";
+/* ============================================================
+   商务合作页 cooperation.css
+   页头、导航、页脚在 base.css。
+   主色 #ff8fb1  辅助色 #ffe9f0  强调色 #e75480
+   ============================================================ */
+
+/* ---------- 页头横幅 ---------- */
+.page-banner{
+	padding-top:25px;
+	margin-bottom:35px;
+}
+.page-banner h1{
+	font-size:34px;
+	color:#e75480;
+	letter-spacing:2px;
+	margin-bottom:10px;
+}
+.intro{
+	width:900px;
+	font-size:16px;
+	line-height:1.9;
+	color:#403328;
+	margin-bottom:18px;
+}
+.page-banner img{
+	width:1200px;
+	height:auto;
+	display:block;
+}
+
+/* ---------- 授权说明 + 右侧快捷入口 ---------- */
+.about{
+	overflow:hidden;
+}
+.about .block{
+	float:left;
+	width:810px;
+	margin-bottom:22px;
+	padding-bottom:18px;
+	border-bottom:1px dashed #ff8fb1;
+}
+.about .block p{
+	font-size:16px;
+	line-height:1.9;
+	color:#403328;
+	margin-bottom:10px;
+	text-indent:2em;
+}
+.about .block .more{
+	display:inline-block;
+	font-size:15px;
+	color:#e75480;
+	text-indent:0;
+}
+.about .block .more:hover{
+	text-decoration:underline;
+}
+.side{
+	float:right;
+	width:320px;
+	padding:22px 20px;
+	background-color:#ffe9f0;
+	border-radius:8px;
+}
+.side .side-title{
+	font-size:18px;
+	font-weight:bold;
+	color:#e75480;
+	margin-bottom:10px;
+}
+.side li{
+	line-height:2.2;
+	font-size:15px;
+}
+.side a:hover{
+	color:#e75480;
+	text-decoration:underline;
+}
+
+/* ---------- 四类合作方式 ---------- */
+.kinds{
+	clear:both;
+	padding-top:30px;
+}
+.kind{
+	float:left;
+	width:230px;
+	min-height:120px;
+	margin-right:40px;
+	padding:20px;
+	background-color:#ffe9f0;
+	border-radius:8px;
+	border-top:4px solid #ff8fb1;
+}
+.kind.last{
+	margin-right:0;
+}
+.kind h3{
+	font-size:18px;
+	color:#e75480;
+	margin-bottom:8px;
+}
+.kind p{
+	font-size:15px;
+	line-height:1.8;
+	color:#403328;
+}
+
+/* ---------- 清浮动：让父元素包住浮动的卡片 ---------- */
+.about .center,
+.kinds .center{
+	overflow:hidden;
+}
+
+/* ---------- 咨询表单 ---------- */
+.apply{
+	padding-top:45px;
+}
+.apply .tip{
+	font-size:16px;
+	line-height:1.9;
+	color:#403328;
+	margin-bottom:20px;
+}
+.apply .tip strong{
+	color:#e75480;
+}
+.form-apply{
+	width:900px;
+}
+.form-apply .row{
+	overflow:hidden;
+	margin-bottom:16px;
+}
+.form-apply label{
+	float:left;
+	width:110px;
+	font-size:15px;
+	line-height:38px;
+	color:#403328;
+}
+.form-apply input,
+.form-apply select,
+.form-apply textarea{
+	float:left;
+	width:748px;
+	padding:0 10px;
+	font-family:"微软雅黑","Microsoft YaHei",Arial,sans-serif;
+	font-size:15px;
+	color:#403328;
+	background-color:#fff;
+	border:1px solid #e6ccd5;
+	border-radius:4px;
+}
+.form-apply input,
+.form-apply select{
+	height:38px;
+}
+.form-apply textarea{
+	height:100px;
+	padding:8px 10px;
+	line-height:1.7;
+	resize:none;
+}
+.form-apply input:focus,
+.form-apply select:focus,
+.form-apply textarea:focus{
+	border:1px solid #ff8fb1;
+	outline:none;
+}
+.form-apply .row-btns{
+	margin-left:110px;
+}
+.form-apply .row-btns input{
+	float:left;
+	width:120px;
+	height:40px;
+	margin-right:16px;
+	background-color:#ff8fb1;
+	color:#fff;
+	font-size:16px;
+	border:none;
+	cursor:pointer;
+}
+.form-apply .row-btns input:hover{
+	background-color:#e75480;
+}

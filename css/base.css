@@ -1,0 +1,214 @@
+@charset "utf-8";
+/* ============================================================
+   公共样式 base.css
+   页头、导航、页脚三块每个页面都一样，所以单独抽出来放在这里，
+   页面自己的样式再各自写在 style.css / kitty.css 等文件里。
+   配色方案：主色 #ff8fb1   辅助色 #ffe9f0   强调色 #e75480
+   ============================================================ */
+
+/* ---------- 1. 全局重置 ---------- */
+*{
+	margin:0;
+	padding:0;
+}
+ul,ol{
+	list-style:none;
+}
+body{
+	font-family:"微软雅黑","Microsoft YaHei",Arial,sans-serif;
+	font-size:16px;
+	line-height:1.8;
+	color:#403328;
+	background-color:#fff;
+}
+a{
+	text-decoration:none;
+	color:#403328;
+}
+img{
+	vertical-align:top;
+	border:0;
+}
+
+/* ---------- 2. 标题层级：h1 页面主标题，h2 区块标题，h3 小块标题 ---------- */
+h1,h2,h3{
+	font-weight:bold;
+}
+h2{
+	font-size:26px;
+	color:#e75480;
+	line-height:1.4;
+	padding-left:12px;
+	border-left:6px solid #ff8fb1;
+	margin-bottom:20px;
+}
+h3{
+	font-size:18px;
+	color:#403328;
+}
+
+/* ---------- 3. 版心：宽 1200px 居中 ---------- */
+.center{
+	width:1200px;
+	margin:0 auto;
+}
+
+/* ---------- 4. 页头：顶部工具栏 + logo ---------- */
+.toolbar{
+	height:36px;
+	background-color:#f6f6f6;
+	border-bottom:1px solid #f0f0f0;
+}
+.toolbar .center{
+	height:36px;
+}
+.toolbar p{
+	float:left;
+	font-size:12px;
+	color:#797778;
+	line-height:36px;
+}
+.toolbar img{
+	float:right;
+	height:36px;
+}
+.logo{
+	height:90px;
+}
+.logo12{
+	float:left;
+	height:90px;
+}
+.logo3{
+	float:right;
+	width:120px;
+	height:30px;
+	margin-top:30px;
+}
+
+/* ---------- 4. 主导航：五个一级栏目 ---------- */
+.nav{
+	background-color:#ff8fb1;
+}
+.nav .center{
+	height:50px;
+}
+.nav li{
+	float:left;
+	position:relative;
+}
+.nav li a{
+	display:block;
+	height:50px;
+	padding:0 30px;
+	color:#fff;
+	font-size:18px;
+	font-weight:bold;
+	line-height:50px;
+	transition:background-color 0.3s;
+}
+.nav li a:hover{
+	background-color:#e75480;
+}
+/* 当前所在栏目高亮：底色换成强调色，下边加一条白线 */
+.nav li a.current{
+	background-color:#e75480;
+	box-shadow:inset 0 -4px 0 #fff;
+}
+/* 二级菜单默认隐藏，鼠标移到一级栏目上才显示 */
+.nav li ul{
+	display:none;
+	position:absolute;
+	left:0;
+	top:50px;
+	width:150px;
+	background-color:#fff;
+	border:1px solid #ffe9f0;
+	z-index:99;
+}
+.nav li:hover ul{
+	display:block;
+}
+.nav li ul li{
+	float:none;
+}
+.nav li ul li a{
+	height:42px;
+	padding:0 18px;
+	color:#403328;
+	font-size:15px;
+	font-weight:normal;
+	line-height:42px;
+	background-color:#fff;
+}
+.nav li ul li a:hover{
+	background-color:#ffe9f0;
+	color:#e75480;
+}
+
+/* ---------- 5. 页脚：快捷入口 + 官方账户 + 版权 ---------- */
+.footer{
+	margin-top:40px;
+	padding-top:25px;
+	background-color:#ffe9f0;
+	border-top:3px solid #ff8fb1;
+}
+.footer .center{
+	overflow:hidden;
+	padding-bottom:18px;
+}
+.fnav{
+	float:left;
+	width:420px;
+}
+.fnav h2{
+	font-size:16px;
+	color:#e75480;
+	border:none;
+	padding-left:0;
+	margin-bottom:8px;
+}
+.fnav li{
+	float:left;
+	width:140px;
+	line-height:32px;
+	font-size:15px;
+}
+.fnav a:hover{
+	color:#e75480;
+	text-decoration:underline;
+}
+.fcode{
+	float:left;
+	width:180px;
+	margin-left:70px;
+	text-align:center;
+}
+.fcode p{
+	font-size:14px;
+	margin-bottom:6px;
+}
+.fcode img{
+	width:140px;
+	height:auto;
+	background-color:#fff;
+	padding:4px;
+}
+.flogo{
+	float:right;
+	width:200px;
+	height:170px;
+}
+.copyright{
+	clear:both;
+	height:38px;
+	background-color:#ff8fb1;
+	color:#fff;
+	font-size:13px;
+	line-height:38px;
+	text-align:center;
+}
+.copyright a{
+	color:#fff;
+	text-decoration:underline;
+}

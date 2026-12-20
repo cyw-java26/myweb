@@ -1,0 +1,132 @@
+@charset "utf-8";
+/* ============================================================
+   店铺查询页 inquire.css
+   页头、导航、页脚在 base.css。
+   主色 #ff8fb1  辅助色 #ffe9f0  强调色 #e75480
+   ============================================================ */
+
+/* ---------- 页头横幅 ---------- */
+.page-banner{
+	padding-top:25px;
+	margin-bottom:35px;
+}
+.page-banner h1{
+	font-size:34px;
+	color:#e75480;
+	letter-spacing:2px;
+	margin-bottom:10px;
+}
+.intro{
+	width:900px;
+	font-size:16px;
+	line-height:1.9;
+	color:#403328;
+	margin-bottom:18px;
+}
+.page-banner img{
+	width:1200px;
+	height:auto;
+	display:block;
+}
+
+/* ---------- 两种门店：左边两张卡片，右边理念侧栏 ---------- */
+.stores{
+	overflow:hidden;
+}
+.store-card{
+	float:left;
+	width:370px;
+	margin-right:20px;
+	padding:16px;
+	background-color:#ffe9f0;
+	border-radius:8px;
+}
+.store-card img{
+	width:370px;
+	height:auto;
+	display:block;
+	border-radius:4px;
+}
+.store-card p{
+	font-size:15px;
+	line-height:1.8;
+	color:#403328;
+	margin-top:12px;
+}
+.side{
+	float:right;
+	width:300px;
+	padding:20px;
+	background-color:#fff;
+	border:1px solid #ffe9f0;
+	border-radius:8px;
+}
+.side h3{
+	font-size:18px;
+	color:#e75480;
+	margin-bottom:8px;
+}
+.side p{
+	font-size:15px;
+	line-height:1.8;
+	color:#403328;
+}
+.side ul{
+	margin-top:12px;
+}
+.side li{
+	margin-bottom:8px;
+}
+.side img{
+	width:260px;
+	height:auto;
+	display:block;
+}
+
+/* ---------- 门店分布表 ---------- */
+.shop{
+	clear:both;
+	padding-top:45px;
+}
+table{
+	width:1200px;
+	border-collapse:collapse;
+	background-color:#fff;
+}
+caption{
+	font-size:15px;
+	color:#797778;
+	text-align:left;
+	padding-bottom:10px;
+}
+table th,
+table td{
+	border:1px solid #ffc9db;
+	padding:12px 10px;
+	font-size:15px;
+	text-align:center;
+	line-height:1.6;
+}
+/* 表头行用主色底、白字，和表格内容区分开 */
+thead th{
+	background-color:#ff8fb1;
+	color:#fff;
+	font-size:16px;
+}
+tbody th{
+	background-color:#ffe9f0;
+	color:#403328;
+}
+tbody tr:hover{
+	background-color:#fff5f8;
+}
+.table-tip{
+	font-size:14px;
+	color:#797778;
+	margin-top:12px;
+}
+
+/* ---------- 清浮动：让父元素包住浮动的门店卡片和侧栏 ---------- */
+.stores .center{
+	overflow:hidden;
+}

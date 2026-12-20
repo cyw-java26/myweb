@@ -1,0 +1,226 @@
+@charset "utf-8";
+/* ============================================================
+   首页 style.css
+   页头、导航、页脚已经写在 base.css 里，这里只管首页自己的模块。
+   主色 #ff8fb1  辅助色 #ffe9f0  强调色 #e75480
+   ============================================================ */
+
+/* ---------- 首屏横幅 ---------- */
+.banner{
+	padding-top:25px;
+}
+.banner h1{
+	font-size:34px;
+	color:#e75480;
+	letter-spacing:2px;
+	margin-bottom:10px;
+}
+.banner .lead{
+	width:900px;
+	font-size:16px;
+	line-height:1.9;
+	color:#403328;
+	margin-bottom:18px;
+}
+.banner .lead strong{
+	color:#e75480;
+}
+/* 只给宽度、高度 auto，图片就按原始比例缩放，不会被拉扁 */
+.banner img{
+	width:1200px;
+	height:auto;
+	display:block;
+}
+
+/* ---------- 四个栏目入口 ---------- */
+.columns{
+	margin-top:20px;
+	padding:25px 0;
+	background-color:#ffe9f0;
+}
+.liebiao li{
+	float:left;
+	width:25%;
+	text-align:center;
+}
+.liebiao img{
+	height:60px;
+	margin-bottom:8px;
+}
+.liebiao strong{
+	display:block;
+	font-size:18px;
+	color:#403328;
+	margin-bottom:4px;
+}
+.liebiao span{
+	display:block;
+	font-size:14px;
+	color:#797778;
+	line-height:1.6;
+}
+.liebiao li a:hover strong{
+	color:#e75480;
+}
+
+/* ---------- 肖像明星的三个特点 ---------- */
+.tedian{
+	padding-top:35px;
+}
+/* 320px 内容 + 左右各 20px 内边距 = 360px 一列，三列加间距正好 1200px */
+.tedian-box{
+	float:left;
+	width:326px;
+	margin-right:50px;
+	margin-top:10px;
+	padding:22px 20px;
+	background-color:#ffe9f0;
+	border-radius:6px;
+}
+.tedian-box.last{
+	margin-right:0;
+}
+.tedian-box h3{
+	font-size:20px;
+	color:#e75480;
+	margin-bottom:10px;
+	text-align:center;
+}
+.tedian-box p{
+	font-size:15px;
+	line-height:1.8;
+	color:#403328;
+}
+
+/* ---------- 主要人物 ---------- */
+.it{
+	padding-top:40px;
+}
+.it ul{
+	overflow:hidden;
+}
+.it li{
+	float:left;
+	width:150px;
+	text-align:center;
+	margin-bottom:15px;
+}
+.it li img{
+	width:120px;
+	height:120px;
+}
+.it li p{
+	font-size:15px;
+	color:#797778;
+	margin-top:8px;
+}
+.it li a:hover p,
+.it li a:hover{
+	color:#e75480;
+}
+
+/* ---------- 联系表单 ---------- */
+.lianxi{
+	padding-top:40px;
+}
+.lianxi-tip{
+	font-size:15px;
+	color:#797778;
+	margin-bottom:20px;
+}
+.form-lianxi{
+	float:left;
+	width:600px;
+}
+.form-lianxi .row{
+	overflow:hidden;
+	margin-bottom:14px;
+}
+.form-lianxi label{
+	float:left;
+	width:70px;
+	font-size:15px;
+	line-height:38px;
+	color:#403328;
+}
+.form-lianxi input{
+	float:left;
+	width:458px;
+	height:36px;
+	padding:0 10px;
+	font-family:"微软雅黑","Microsoft YaHei",Arial,sans-serif;
+	font-size:15px;
+	color:#403328;
+	border:1px solid #e6ccd5;
+	border-radius:4px;
+}
+.form-lianxi textarea{
+	float:left;
+	width:458px;
+	height:110px;
+	padding:8px 10px;
+	font-family:"微软雅黑","Microsoft YaHei",Arial,sans-serif;
+	font-size:15px;
+	color:#403328;
+	border:1px solid #e6ccd5;
+	border-radius:4px;
+	resize:none;
+}
+/* 输入框获得焦点时边框换成主色，让用户知道光标在哪一栏 */
+.form-lianxi input:focus,
+.form-lianxi textarea:focus{
+	border:1px solid #ff8fb1;
+	outline:none;
+}
+.form-lianxi .row-btns{
+	margin-left:70px;
+}
+.form-lianxi .row-btns input{
+	float:left;
+	width:90px;
+	height:38px;
+	margin-right:16px;
+	background-color:#ff8fb1;
+	color:#fff;
+	font-size:16px;
+	border:none;
+	border-radius:4px;
+	cursor:pointer;
+}
+.form-lianxi .row-btns input:hover{
+	background-color:#e75480;
+}
+
+/* ---------- 清浮动 ----------
+   下面三个 .center 里面都是浮动的子块，父元素会被撑成 0 高，
+   加 overflow:hidden 让父元素把浮动的孩子包住，页脚才不会压上来 */
+.columns .center,
+.tedian .center,
+.lianxi .center{
+	overflow:hidden;
+}
+
+/* ---------- 客服信息侧栏 ---------- */
+.kefu{
+	float:right;
+	width:300px;
+	padding:20px;
+	background-color:#ffe9f0;
+	text-align:center;
+	border-radius:6px;
+}
+.kefu h3{
+	font-size:18px;
+	color:#e75480;
+	margin-bottom:10px;
+}
+.kefu img{
+	width:200px;
+	height:auto;
+	margin-bottom:12px;
+}
+.kefu p{
+	font-size:14px;
+	line-height:1.9;
+	color:#403328;
+}
